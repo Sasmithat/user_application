@@ -1,0 +1,16 @@
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User List</title>
+</head>
+<body>
+    <h1>User</h1>
+    <ul>
+        <li th:each="user : ${users}" th:text="${user.name}"></li>
+    </ul>
+    <h2>Add User</h2>
+    <form action="/add" method="post">
+        <input type="text" name="name" placeholder="Enter name" required />
+        <button type="submit">Add User</button>
+    </form>
+</body>
+</html>

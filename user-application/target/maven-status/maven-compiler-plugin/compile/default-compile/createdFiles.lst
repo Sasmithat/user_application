@@ -1,0 +1,4 @@
+com\simple\user_application\controller\UserController.class
+com\simple\user_application\model\User.class
+com\simple\user_application\repository\UserRepository.class
+com\simple\user_application\UserApplication.class
